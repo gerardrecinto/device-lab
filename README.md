@@ -49,4 +49,6 @@ Scenarios: `balanced`, `noisy`, and `flaky` (one device fails everything between
 
 Not verified: it has not scheduled real devices, and the jobs, devices and chipset names are invented.
 
+Contributing: see [CONTRIBUTING.md](CONTRIBUTING.md). Good first issues are labelled.
+
 MIT licensed.
